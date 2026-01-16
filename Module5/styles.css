@@ -1,0 +1,69 @@
+/*Manjot Chamdal WD-201*/
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 40px;
+    background-image: url("Pic.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Section Titles */
+h3 {
+    background: #f3e9dc;
+    color: #5c3a1e;
+    padding: 10px 15px;
+    border-left: 6px solid #5c3a1e;
+    width: fit-content;
+    border-radius: 5px;
+    margin-top: 30px;
+}
+
+/* TABLE DESIGN */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: #fffdf8;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+}
+
+/* Table cells */
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #c7a67a;
+    font-size: 15px;
+}
+
+/* Left column */
+td:first-child {
+    background: #d2b48c;
+    color: #3b240f;
+    font-weight: bold;
+    width: 45%;
+}
+
+/* Right column */
+td:last-child {
+    background: #fff3db;
+    color: #3b240f;
+}
+
+/* Hover effect */
+table tr:hover td {
+    background: #f0e0c6;
+    transition: 0.3s;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    margin-top: 30px;
+    background: #5c3a1e;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+}
